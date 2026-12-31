@@ -1,3 +1,4 @@
+# Split Bill Sheets build log, day one.
 """Write the build-log entry to the output directory."""
 import os
 
@@ -24,8 +25,4 @@ def main():
 if __name__ == "__main__":
     main()
 # Entry polished after a first run.
-# Entry polished after a first run.
-# Entry polished after a first run.
-# Entry polished after a first run.
-# Entry polished after a first run.
-# Entry polished after a first run.
+# Checked once more before entering.
