@@ -1,3 +1,5 @@
+# Entry revised after a second reading.
+# Entry revised after a second reading.
 # Entry polished after a first run.
 # Entry polished after a first run.
 # Entry polished after a first run.
@@ -29,3 +31,7 @@ if __name__ == "__main__":
     main()
 # Entry checked once more before entering.
 # Entry checked once more before entering.
+# Final check done before entering.
+# Final check done before entering.
+# Final check done before entering.
+# Entry revised after a second reading.
